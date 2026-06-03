@@ -1,0 +1,22 @@
+{
+  "name": "npm-slugify",
+  "version": "1.0.0",
+  "description": "Js library to slugify a string",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "Taha @ SanTaha03"
+  },
+  "keywords": [
+    "slugify",
+    "string"
+  ],
+  "author": "Taha @ SanTaha03",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
